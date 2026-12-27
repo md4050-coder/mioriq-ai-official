@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d1c"><meta name="description" content="MIORIQ AI — Your smart AI workspace">
+<link rel="icon" href="assets/favicon.png"><title>MIORIQ AI — Smart AI Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><img src="assets/mioriq-logo.png" alt="MIORIQ AI logo"><div><b>MIORIQ <i>AI</i></b><small>YOUR SMART WORKSPACE</small></div></div>
+    <button class="new-chat" id="newChat">＋ <span data-bn="নতুন চ্যাট" data-en="New chat">নতুন চ্যাট</span></button>
+    <div class="side-label" data-bn="সাম্প্রতিক" data-en="Recent">সাম্প্রতিক</div>
+    <div id="chatList" class="chat-list"></div>
+    <div class="side-bottom">
+      <div class="plan"><span class="dot"></span><span data-bn="ওয়েব সংস্করণ" data-en="Web edition">ওয়েব সংস্করণ</span></div>
+      <a href="#" id="appLink" class="app-link">↓ <span data-bn="Android অ্যাপ" data-en="Android app">Android অ্যাপ</span></a>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Menu">☰</button>
+      <div class="model"><span class="spark">✦</span> MIORIQ AI <small>WEB</small></div>
+      <div class="top-actions">
+        <button class="lang" id="langBtn">বাংলা / EN</button>
+        <div class="menu-wrap"><button class="icon-btn" id="moreBtn" aria-label="More">⋯</button>
+          <div class="menu" id="moreMenu">
+            <button data-feature="voice">🎙️ <span data-bn="ভয়েস অ্যাসিস্ট্যান্ট" data-en="Voice Assistant">ভয়েস অ্যাসিস্ট্যান্ট</span></button>
+            <button data-feature="image">🎨 <span data-bn="ছবি তৈরি" data-en="Image generation">ছবি তৈরি</span></button>
+            <button data-feature="file">📎 <span data-bn="ফাইল বিশ্লেষণ" data-en="File analysis">ফাইল বিশ্লেষণ</span></button>
+            <button data-feature="camera">📷 <span data-bn="ক্যামেরা" data-en="Camera">ক্যামেরা</span></button>
+            <button data-feature="live">🔴 <span data-bn="লাইভ টক" data-en="Live Talk">লাইভ টক</span></button>
+            <button data-feature="translate">🌐 <span data-bn="অনুবাদ" data-en="Translation">অনুবাদ</span></button>
+            <button data-feature="learn">📚 <span data-bn="ইংরেজি শেখা" data-en="English learning">ইংরেজি শেখা</span></button>
+            <button data-feature="history">🕘 <span data-bn="চ্যাট ইতিহাস" data-en="Chat history">চ্যাট ইতিহাস</span></button>
+            <button data-feature="settings">⚙️ <span data-bn="সেটিংস" data-en="Settings">সেটিংস</span></button>
+            <button data-feature="about">ⓘ <span data-bn="পরিচিতি" data-en="About">পরিচিতি</span></button>
+            <a href="#" id="menuDownload">⬇️ <span data-bn="অ্যাপ ডাউনলোড" data-en="Download app">অ্যাপ ডাউনলোড</span></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="conversation" id="conversation">
+      <div class="welcome" id="welcome">
+        <img src="assets/mioriq-logo.png" alt="" class="hero-logo">
+        <div class="eyebrow">✦ YOUR SMART WORKSPACE</div>
+        <h1 data-bn="আজ কী নিয়ে কাজ করব?" data-en="What can I help you with?">আজ কী নিয়ে কাজ করব?</h1>
+        <p data-bn="প্রশ্ন করো, শিখো, পরিকল্পনা করো—MIORIQ AI তোমার পাশে।" data-en="Ask, learn, plan and create with MIORIQ AI.">প্রশ্ন করো, শিখো, পরিকল্পনা করো—MIORIQ AI তোমার পাশে।</p>
+        <div class="suggestions">
+          <button data-prompt-bn="কৃত্রিম বুদ্ধিমত্তা সহজভাবে বুঝিয়ে দাও।" data-prompt-en="Explain artificial intelligence in simple terms.">✦ <span data-bn="AI সহজভাবে বুঝিয়ে দাও" data-en="Explain AI simply">AI সহজভাবে বুঝিয়ে দাও</span></button>
+          <button data-prompt-bn="আমাকে ইংরেজি শেখার জন্য ৫টি সহজ বাক্য শেখাও।" data-prompt-en="Teach me five simple English sentences.">⌁ <span data-bn="ইংরেজি শেখাও" data-en="Teach me English">ইংরেজি শেখাও</span></button>
+          <button data-prompt-bn="আমার জন্য একটি সুন্দর দিনের পরিকল্পনা তৈরি করো।" data-prompt-en="Create a useful plan for my day.">▦ <span data-bn="দিনের পরিকল্পনা" data-en="Plan my day">দিনের পরিকল্পনা</span></button>
+          <button data-prompt-bn="এই বিষয়টি ধাপে ধাপে বুঝিয়ে দাও।" data-prompt-en="Explain this topic step by step.">☷ <span data-bn="ধাপে ধাপে শেখাও" data-en="Teach step by step">ধাপে ধাপে শেখাও</span></button>
+        </div>
+      </div>
+      <div id="messages" class="messages"></div>
+    </section>
+    <div class="composer-area">
+      <form id="chatForm" class="composer">
+        <textarea id="prompt" rows="1" placeholder="MIORIQ AI-কে কিছু জিজ্ঞেস করো..." data-placeholder-bn="MIORIQ AI-কে কিছু জিজ্ঞেস করো..." data-placeholder-en="Message MIORIQ AI..." autocomplete="off"></textarea>
+        <button id="sendBtn" type="submit" aria-label="Send">↑</button>
+      </form>
+      <div class="disclaimer" data-bn="MIORIQ AI ভুল করতে পারে। গুরুত্বপূর্ণ তথ্য যাচাই করে নাও।" data-en="MIORIQ AI can make mistakes. Verify important information.">MIORIQ AI ভুল করতে পারে। গুরুত্বপূর্ণ তথ্য যাচাই করে নাও।</div>
+    </div>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-x" id="modalClose">×</button><div class="modal-icon">✦</div><h2 id="modalTitle">MIORIQ AI</h2><p id="modalText"></p><a class="primary" id="modalAction" href="#">Android অ্যাপ দেখুন</a></div></div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

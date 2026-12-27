@@ -1,0 +1,11 @@
+MIORIQ AI 2.7.0 — পরের পাঁচটি আপগ্রেড
+
+6. Personalization: Midnight, Ocean, Violet, Forest, Rose, Slate ব্যাকগ্রাউন্ড।
+7. AI Tools Center: ৮টি prompt shortcut; বেছে নিলে নির্দেশ চ্যাট ইনপুটে বসে।
+8. Smart Memory: ব্যবহারকারী নিজে মেমোরি যোগ/মুছতে পারবেন; স্বয়ংক্রিয়ভাবে ব্যক্তিগত তথ্য সংগ্রহ করে না।
+9. Update System: versionCode, versionName, HTTPS APK URL validation এবং cache-busting।
+   config.js-এ MIORIQ_UPDATE_URL-এ প্রকাশিত version.json-এর HTTPS URL দিতে হবে।
+   version.json.example-এর YOUR-DOMAIN ও APK URL নিজের প্রকাশিত ঠিকানা দিয়ে বদলাতে হবে।
+10. Security & Performance: WebView file-origin cross-access বন্ধ, Android Safe Browsing, reduced-motion CSS.
+
+এটি Android source project; APK নয়। Android build, real-device test, update install এবং AI/voice/image/document live test এখানে চালানো হয়নি।

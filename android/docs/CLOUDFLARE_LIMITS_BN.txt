@@ -1,0 +1,15 @@
+Worker-এ আসল সীমা (v3.2) — অনেক ব্যবহারকারী হলে আপনার key বাঁচাতে
+
+১. docs/worker.js এর কোড Cloudflare > Worker > Edit code তে বসিয়ে Deploy করুন।
+   এতে প্রতি IP থেকে মিনিটে ৪০টি উত্তর-অনুরোধের সীমা চালু হয় (কোনো সেটআপ ছাড়াই)।
+   সীমা বদলাতে: Settings > Variables এ BURST_MAX বসান।
+
+২. (ঐচ্ছিক) দৈনিক সীমা: Workers & Pages > KV > Create namespace (নাম: mioriq-rate)।
+   তারপর Worker > Settings > Bindings > Add > KV namespace, Variable name: RATE।
+   DAILY_MAX (ডিফল্ট ৪০০) দিয়ে সীমা বদলান।
+   সতর্কতা: ফ্রি প্ল্যানে KV লেখা দিনে ১০০০টা মাত্র; বেশি ব্যবহারকারী হলে পেইড প্ল্যান লাগবে,
+   নইলে এই ধাপ বাদ দিয়ে নিচের ৩ নম্বর ব্যবহার করুন।
+
+৩. Cloudflare Dashboard > Security > WAF > Rate limiting rules: প্রতি IP-তে ১০ সেকেন্ডে ২০ অনুরোধের নিয়ম বানিয়ে রাখুন (ফ্রি প্ল্যানে ১টি নিয়ম চলে)।
+
+৪. মনে রাখুন: Worker ফ্রি প্ল্যানে দিনে মোট ১,০০,০০০ অনুরোধ, আর Gemini ফ্রি key-এর নিজস্ব কোটা আছে। "আনলিমিটেড ব্যবহারকারী" তাই এক key-তে সম্ভব নয়; ব্যবহার বাড়লে পেইড Gemini বিলিং লাগবে।

@@ -1,0 +1,7 @@
+{
+  "versionCode": 741,
+  "versionName": "7.4.1",
+  "minimumVersionCode": 28,
+  "releaseNotes": "Fixed immediate Google login/logout UI synchronization and restored all six visible top shortcuts.",
+  "version": "7.4.1"
+}

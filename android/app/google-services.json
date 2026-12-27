@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "486616388139",
+    "project_id": "mioriq-ai",
+    "storage_bucket": "mioriq-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486616388139:android:6e0fe2188118798ecf906e",
+        "android_client_info": {
+          "package_name": "com.mioriq.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486616388139-vnrja78osui3dnnf9t2o4do4458cg4so.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk2DKppO_mvbvn-mlEfWDKy3kDTtf3j-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486616388139-vnrja78osui3dnnf9t2o4do4458cg4so.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+MIORIQ AI 6.8.6 — বাধ্যতামূলক Google Login
+
+- প্রথমবার অ্যাপ খুললেই পূর্ণ-পর্দার Google Login দেখাবে।
+- Firebase Authentication-এ সফল সাইন-ইন না হওয়া পর্যন্ত মূল অ্যাপ ব্যবহার করা যাবে না।
+- লগইন অবস্থা Firebase থেকে যাচাই হবে; আগের বৈধ সেশন থাকলে সরাসরি অ্যাপে প্রবেশ করবে।
+- Logout করলে আবার Login Screen দেখাবে।
+- সফল লগইনের পর আগের Firestore chat ও memory sync চালু হবে।
+
+নোট: Google Sign-In ব্যবহারের জন্য Firebase Console-এ Google provider enabled, সঠিক Android package name এবং যে signing certificate দিয়ে APK তৈরি হবে তার SHA-1/SHA-256 নিবন্ধিত থাকতে হবে।

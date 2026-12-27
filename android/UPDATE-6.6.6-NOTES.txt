@@ -1,0 +1,9 @@
+MIORIQ AI 6.6.6 FREE — Room Photo Editor
+
+- Added upload of a real room photo for AI interior redesign.
+- Optional second image can be supplied as a ceiling-design reference.
+- Added instructions for furniture placement, lighting, room dimensions and preserving the original room perspective.
+- Kept the existing dimension-based 3D Room Designer.
+- Uses the existing Gemini image-edit API/key; model availability, billing, quota and multi-image input support are required.
+- AI output is a visual concept, not dimensionally exact CAD or construction documentation.
+- APK build and physical-device testing are still required.

@@ -1,0 +1,8 @@
+MIORIQ AI 7.4.1 — সংশোধন
+
+১) Google লগইন সফল হলে Firebase-এর বর্তমান session থেকে WebView UI বারবার synchronize হবে; callback মিস হলেও অ্যাপ সামনে এলে state পুনরায় পড়বে।
+২) লগআউটের সময় Firebase session clear হয়েছে কি না যাচাই করে UI আপডেট হবে; Google Sign-In client cleanup শেষে আবার state যাচাই হবে।
+৩) উপরের শর্টকাটে ছয়টি বোতাম দৃশ্যমান রাখা হয়েছে: লাইভ কথা, আরও, English শেখো, ছবি, ফাইল, ক্যামেরা। ছোট স্ক্রিনে ৩×২ গ্রিড এবং বড় স্ক্রিনে এক সারিতে দেখাবে।
+৪) Version: 7.4.1 (741)।
+
+নোট: ZIP/source-level checks করা হয়েছে। Android Gradle build, Firebase Console OAuth/SHA configuration এবং বাস্তব ফোনে Google login/logout পরীক্ষা এই পরিবেশে করা যায়নি।

@@ -1,0 +1,16 @@
+MIORIQ AI 6.8.3 — ESSENTIAL PERSONAL TOOLKIT
+
+নতুন ১০টি লোকাল টুল:
+1. কাজের তালিকা (To-do Planner)
+2. দ্রুত নোট (Quick Notes)
+3. মুড জার্নাল (Mood Journal)
+4. লক্ষ্য ট্র্যাকার (Goal Tracker)
+5. অভ্যাস ট্র্যাকার (Habit Tracker)
+6. খরচের হিসাব (Budget Tracker)
+7. ফ্ল্যাশকার্ড (Flashcards)
+8. দৈনিক কুইজ (নিজস্ব প্রশ্ন-উত্তর)
+9. ২৫ মিনিট ফোকাস টাইমার
+10. দৈনিক আত্মপর্যালোচনা (Daily Reflection)
+
+তথ্য এই ডিভাইসের WebView localStorage-এ থাকে; ক্লাউড সিঙ্ক নেই।
+এই ZIP Android source project; APK নয়।

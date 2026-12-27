@@ -1,0 +1,19 @@
+MIORIQ AI 7.4.0 — Login / Logout reliability update
+
+- Firebase Auth state listener now republishes authoritative login state.
+- Logout invalidates pending login callbacks and signs out of Firebase immediately.
+- UI receives signed-out state immediately instead of waiting for Google signOut task.
+- Google client cleanup is completed asynchronously and reports warnings.
+- Login/logout buttons show progress and recover from errors.
+
+Important setup requirements:
+- Enable Google provider in Firebase Authentication.
+- Register the Android app SHA-1 and SHA-256 fingerprints in Firebase project settings.
+- Keep the correct package name com.mioriq.ai and matching OAuth Web client ID.
+- Publish Firestore security rules before enabling cloud sync.
+
+Source validation does not prove live Google login works on a device. Build and test on Android with the same signing key.
+
+Source archive correction (27 Dec 2026):
+- Removed duplicate onDestroy() method declaration in MainActivity.java, which would prevent Java compilation. AuthStateListener and timeout cleanup are now included in the remaining onDestroy().
+- Corrected update/version.json version field and release notes to 7.4.0.

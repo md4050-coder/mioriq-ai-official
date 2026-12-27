@@ -1,0 +1,9 @@
+MIORIQ AI 6.6.2 — Video Translator subtitle-preview update
+
+- Added translated WebVTT subtitle download.
+- Added subtitle-on-video preview synchronized to the original video timeline.
+- Original video picture and original audio remain unchanged during subtitle preview.
+- Existing SRT and TXT downloads remain available.
+- Full dubbed MP4 export, replacing dialogue audio, speaker-voice matching and lip-sync are not included: these require a connected video dubbing/rendering provider.
+
+APK build and device testing have not been performed in this environment.

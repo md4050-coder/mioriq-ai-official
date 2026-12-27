@@ -1,0 +1,11 @@
+MIORIQ AI v4.1.0 — English Learning Coach
+==========================================
+- Added a dedicated “English শেখো” button.
+- Six guided learning levels: Starter, Beginner, Elementary, Intermediate, Advanced, and Fluent & Professional.
+- Each lesson includes English phrase, Bangla meaning, usage/grammar explanation, native English text-to-speech, and a short writing exercise with feedback.
+- Added daily English-learning reminder scheduling through Android notifications.
+- Existing chat, voice, and app theme are retained.
+
+Reminder note:
+Android 13+ requires notification permission. The user must allow notifications.
+The app source project is updated; an APK still needs to be built and signed in the Android build environment.

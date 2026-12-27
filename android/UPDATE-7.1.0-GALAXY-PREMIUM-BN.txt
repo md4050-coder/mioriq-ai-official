@@ -1,0 +1,8 @@
+MIORIQ AI 7.1.0 — GALAXY PREMIUM
+
+• Galaxy-inspired midnight interface with blue, violet and cyan accents.
+• Premium glass-style buttons with clearer visual hierarchy.
+• Home screen shortcuts now include short descriptions for easier navigation.
+• Existing chat, voice, learning, finance, business and other tools are retained in the source project.
+
+নোট: এটি Source ZIP; APK নয়। Android ডিভাইসে পূর্ণ runtime পরীক্ষা এই প্যাকেজ তৈরির অংশ হিসেবে করা হয়নি।

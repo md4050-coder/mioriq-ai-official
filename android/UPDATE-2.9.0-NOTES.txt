@@ -1,0 +1,9 @@
+MIORIQ AI v2.9.0
+
+- Added a 75-second timeout for streaming AI requests so a stalled request does not wait indefinitely.
+- Added limited backoff retries for temporary HTTP 429/500/502/503/504 server responses.
+- Added duplicate-send protection while a response is already being generated.
+- Improved timeout feedback in Bangla.
+- Preserved existing chat storage, app ID, API proxy URL, and existing features.
+
+Note: Retries cannot bypass Gemini quota limits. A quota-exhausted API key still requires waiting for quota reset or using an eligible key/plan. This is a source-code update; APK build and device testing remain to be done.

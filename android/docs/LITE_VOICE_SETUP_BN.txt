@@ -1,0 +1,12 @@
+MIORIQ AI 1.9.7 — Lite Voice
+
+এই সংস্করণে Firebase Live API ব্যবহার করা হয় না।
+Lite Voice: Android SpeechRecognizer দিয়ে কথা লিখে নেয়, Gemini GenerateContent API-তে প্রশ্ন পাঠায়, তারপর Android TextToSpeech দিয়ে উত্তর পড়ে শোনায়।
+
+প্রথমবার চালু করার আগে Gemini API key দিতে হবে। অ্যাপের বাম পাশের মেনু > API key বসাও / বদলাও। API key ফোনে local storage-এ থাকে।
+
+নিরাপত্তা: প্রকাশিত অ্যাপে সরাসরি API key রাখা production-এর জন্য নিরাপদ নয়। বাস্তব public release-এর আগে নিজের backend/proxy দিয়ে API request পাঠানো উচিত এবং API key-তে সীমা/রেস্ট্রিকশন দিতে হবে।
+
+Lite Voice একবারে একটি প্রশ্ন নেয়; এটি সবসময় চালু থাকা Live Voice নয়। বাংলা/ইংরেজি ভাষা বোতাম দিয়ে বদলানো যায়। ফোনে বাংলা Text-to-Speech voice না থাকলে Android-এর Text-to-Speech voice data ইনস্টল করতে হবে।
+
+Build: Android Studio/Code Assist-এ এই project root খুলে Gradle sync/build করো। Source ZIP, APK নয়।

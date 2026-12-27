@@ -1,0 +1,4 @@
+MIORIQ AI
+Version: 7.4.1
+Version Code: 741
+Changes: Google login/logout state synchronization; six visible top shortcuts; source validation.

@@ -1,0 +1,9 @@
+MIORIQ AI 7.2.0 — Galaxy Premium Live Voice
+
+• ChatGPT Voice Mode-ধাঁচের পূর্ণস্ক্রিন লাইভ ভয়েস UI।
+• মাইক্রোফোনের আসল ইনপুট লেভেল অনুযায়ী orb ও waveform নড়বে।
+• Listening, thinking ও speaking অবস্থার আলাদা ভিজ্যুয়াল।
+• বিদ্যমান Gemini Live audio streaming ও Android mic/speaker bridge রাখা হয়েছে।
+• ভয়েস কন্ট্রোলগুলো মোবাইলে সহজে ব্যবহারযোগ্য করা হয়েছে।
+
+নোট: লাইভ ভয়েসের কাজের জন্য ইন্টারনেট, অনুমোদিত মাইক্রোফোন পারমিশন, API key এবং সমর্থিত Gemini Live endpoint প্রয়োজন।

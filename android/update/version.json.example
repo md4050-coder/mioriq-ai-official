@@ -1,0 +1,7 @@
+{
+  "versionName": "2.7.0",
+  "versionCode": 30,
+  "apkUrl": "https://YOUR-DOMAIN.example/MIORIQ-AI-2.7.0.apk",
+  "notes": "Personalization backgrounds, AI Tools Center, Smart Memory, update checks, and security/performance improvements.",
+  "force": false
+}

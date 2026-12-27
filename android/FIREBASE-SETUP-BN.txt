@@ -1,0 +1,25 @@
+MIORIQ AI 6.8.5 — Google Login ও Cloud Sync
+
+এই আপডেটে Google Sign-In (Firebase Authentication) এবং Firestore-এ প্রতি ব্যবহারকারীর আলাদা chat ও memory sync যোগ করা হয়েছে।
+
+প্রয়োজনীয় Firebase Console কাজ (একবার):
+1. Firebase Console > Authentication > Sign-in method > Google Enable করুন।
+2. Project settings > Your apps > Android app com.mioriq.ai-তে আপনার release signing certificate-এর SHA-1 এবং SHA-256 যোগ করুন। Debug এবং release key আলাদা হলে দুটিই যোগ করুন।
+3. Google Cloud Console-এ OAuth consent screen সম্পূর্ণ করুন; প্রয়োজন হলে test users যোগ করুন।
+4. Firestore Database তৈরি করুন। Production-এ নিচের মতো rules ব্যবহার করুন যাতে প্রত্যেকে শুধু নিজের ডেটা পড়ে/লিখতে পারে:
+
+ rules_version = '2';
+ service cloud.firestore {
+   match /databases/{database}/documents {
+     match /users/{userId}/{document=**} {
+       allow read, write: if request.auth != null && request.auth.uid == userId;
+     }
+   }
+ }
+
+5. Firebase Authentication-এ Google provider-এর Web client ID google-services.json-এ থাকা ID-এর সঙ্গে মিলতে হবে।
+6. Build করে ইনস্টল করুন। প্রথম Google Login-এ আগের লোকাল চ্যাট ও মেমোরি ক্লাউডে আপলোড হবে। পরের লগইনে একই অ্যাকাউন্টের ডেটা ফেরত আসবে।
+
+গুরুত্বপূর্ণ: Firebase-এ SHA-1/SHA-256 যোগ না করলে Google sign-in ব্যর্থ হতে পারে। এই ZIP-এ google-services.json রাখা হয়েছে। Firebase project-এর Firestore rules, billing/quotas এবং Console settings এই ZIP থেকে স্বয়ংক্রিয়ভাবে পরিবর্তন করা যায় না।
+
+ডেটা: users/{uid}/chats/{chatId} এবং users/{uid}/private/memory। Firestore-এ চ্যাটের প্রতিটি ডকুমেন্ট আলাদা রাখা হয়। লোকাল স্টোরেজও রাখা হয়েছে, তাই অফলাইনে অ্যাপ চলবে।

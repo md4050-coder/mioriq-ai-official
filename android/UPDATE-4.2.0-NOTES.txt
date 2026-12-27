@@ -1,0 +1,9 @@
+MIORIQ AI v4.2.0 — IELTS Preparation Update
+============================================
+- Added IELTS Foundation and Band 5–9 preparation tracks.
+- Added practice for Reading, Listening, Writing and Speaking.
+- Reading and Listening include sample multiple-choice exercises and explanations.
+- Writing includes a task prompt, word counter and self-review checklist.
+- Speaking includes a practice prompt with text-to-speech and self-review checklist.
+- Practice feedback is educational only; it is not an official IELTS score or certificate.
+- Existing English Coach and daily reminder feature retained.

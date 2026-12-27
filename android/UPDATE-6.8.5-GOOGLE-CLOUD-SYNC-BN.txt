@@ -1,0 +1,7 @@
+MIORIQ AI 6.8.5 — Google Login & Cloud Memory
+- Added Firebase Google Authentication through native Android Google Sign-In.
+- Added per-account Firestore chat backup and memory sync.
+- Existing local chats are preserved and uploaded after first successful login.
+- Cloud chats are merged with local chats after login.
+- Added Google login/logout panel in the chat drawer.
+- Added Firebase setup instructions and Firestore security rules.

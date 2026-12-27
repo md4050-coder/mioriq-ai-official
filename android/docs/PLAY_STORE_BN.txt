@@ -1,0 +1,11 @@
+Play Store-এ দেওয়ার ধাপ (v3.2)
+
+১. app/src/main/AndroidManifest.xml থেকে এই লাইন মুছুন (Play Store অ্যাপের ভেতর থেকে APK ইনস্টল করতে দেয় না):
+   <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+   মুছলে অ্যাপ নিজে বুঝে নেয় (canSelfUpdate) ও অ্যাপের ভেতরের আপডেট বাটন লুকিয়ে ফেলে।
+২. app/build.gradle এ versionCode বাড়ান, Release AAB বানান, আপনার keystore দিয়ে সাইন করুন (keystore ব্যাকআপ রাখুন)।
+৩. (ঐচ্ছিক) কোড ছোট করতে release এ minifyEnabled true করুন ও proguardFiles যোগ করুন:
+   proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+   (proguard-rules.pro এই প্রজেক্টে দেওয়া আছে; JS ব্রিজ রক্ষা করে। Release এ ভালো করে টেস্ট করুন।)
+৪. গোপনীয়তা নীতি: docs/PRIVACY_POLICY_BN.txt একটা ওয়েবপেজে (যেমন GitHub Pages) দিয়ে লিংক Play Console এ দিন; যোগাযোগের ঠিকানা বসান।
+৫. Data safety ফর্মে ঘোষণা: চ্যাট/ছবি/ফাইল/ভয়েস AI সেবায় পাঠানো হয় (উত্তর তৈরির জন্য), বিক্রি বা বিজ্ঞাপনে ব্যবহার হয় না, ফোনে সংরক্ষিত।

@@ -1,0 +1,3 @@
+এই অ্যাপ এখন https://calm-poetry-a212.mnyeasin2004.workers.dev সার্ভার দিয়ে Gemini কে ডাকে।
+আসল API key শুধু Cloudflare Worker এর Secret (GEMINI_API_KEY) এ থাকে।
+key বদলাতে: Cloudflare > Worker > Settings > Variables and Secrets।

@@ -1,0 +1,14 @@
+MIORIQ AI 6.8.9 — Google Login ও দীর্ঘ মাইক্রোফোন ডিকটেশন সংশোধন
+
+এই আপডেটে:
+- Google Sign-In আটকে থাকলে ৩০ সেকেন্ডে ব্যবহারকারীকে পরিষ্কার ত্রুটি দেখাবে; বাটন আবার চালু হবে।
+- Firebase credential login সফল/ব্যর্থ/বাতিল হলে লগইন UI সঠিকভাবে রিসেট হবে।
+- Logout-এর সময় Firebase ও Google Sign-In session পরিষ্কার করে UI-তে logged-out অবস্থা দেখানো হবে।
+- SpeechRecognizer-এর pause window বাড়ানো হয়েছে; একাধিক speech segment যোগ হয়ে একই লেখায় জমা হবে।
+- পুরোনো recognizer বন্ধ হওয়ার পর তার late callback নতুন dictation session-এ হস্তক্ষেপ করবে না।
+
+গুরুত্বপূর্ণ Firebase সেটআপ:
+এই সোর্সের google-services.json-এ Web OAuth client ID আছে, কিন্তু Android OAuth client entry নেই। Google Login পুরোপুরি চালু করতে Firebase Console > Project settings > Your apps > Android app (com.mioriq.ai)-এ যে signing key দিয়ে APK সাইন করা হবে তার SHA-1 ও SHA-256 যোগ করতে হবে। এরপর Google provider Authentication > Sign-in method-এ Enable করে নতুন google-services.json ডাউনলোড করে app/google-services.json-এ বসাতে হবে। Debug ও Release signing key আলাদা হলে দুটির fingerprint-ই যোগ করতে হবে।
+
+পরীক্ষার অবস্থা:
+সোর্স কোডে পরিবর্তন করা হয়েছে এবং JavaScript syntax পরীক্ষা করা হবে। এই পরিবেশে Android SDK/Gradle build ও বাস্তব ডিভাইসে Google/Firebase login এবং microphone পরীক্ষা করা হয়নি; তাই APK build সফল বা সব ডিভাইসে কাজ নিশ্চিত বলা হচ্ছে না।

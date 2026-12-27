@@ -1,0 +1,19 @@
+MIORIQ AI 7.0.0 — Premium Foundation
+
+এই সংস্করণে:
+- Premium Midnight UI: নতুন gradient, glass-style header, উন্নত chat bubble, home hero, quick actions, composer, drawer, voice, learning ও toolkit cards।
+- আগের AI chat, login, voice, English learning, image, video translator, 3D room designer, finance ও toolkit ফিচারগুলো রেখে UI refresh করা হয়েছে।
+- Smart Memory-তে প্রতিটি নতুন তথ্য যোগ করার আগে আলাদা সম্মতি নিশ্চিত করা হয়।
+- Finance ledger-এ local date ব্যবহার করা হয়েছে; UTC তারিখের কারণে ভুল দিন দেখানোর ঝুঁকি কমানো হয়েছে।
+- বিভ্রান্তিকর all-record balance লাইন সরানো হয়েছে; নির্বাচিত মাসের closing balance-ই দেখানো হয়।
+- Android versionCode 700, versionName 7.0.0।
+
+গুরুত্বপূর্ণ সীমাবদ্ধতা:
+- এটি Source ZIP; APK build বা বাস্তব Android device test করা হয়নি।
+- UI-তে privacy intent ও memory consent উন্নত হয়েছে, কিন্তু সম্পূর্ণ account isolation নিশ্চিত করতে Firestore Security Rules, logout account-switch test এবং cloud data migration আলাদাভাবে যাচাই করতে হবে।
+- Finance ও toolkit-এর কিছু তথ্য এই ডিভাইসে local storage-এ থাকে; cloud sync আছে বলে ধরে নেওয়া যাবে না।
+- AI ব্যবহারের খরচ/ফ্রি quota নির্ভর করে সংযুক্ত provider-এর বর্তমান সীমার ওপর।
+
+Firestore privacy rules:
+- প্রজেক্টে firestore.rules নামে একটি প্রস্তাবিত UID-isolation rules ফাইল যোগ করা হয়েছে।
+- এটি Firebase Console → Firestore Database → Rules-এ যাচাই করে Publish না করা পর্যন্ত কার্যকর হবে না। Publish করার আগে নিশ্চিত করতে হবে অ্যাপের সব Firestore path users/{uid}/... এর অধীনে আছে।

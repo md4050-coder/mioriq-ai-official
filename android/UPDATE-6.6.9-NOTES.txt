@@ -1,0 +1,7 @@
+MIORIQ AI 6.6.9 FREE — Translator + 3D Room Render Fix
+
+- Video Translator model changed from retired gemini-2.5-flash to gemini-3.5-flash-lite.
+- Dimension-based AI 3D Room Designer prompt improved for a clearer three-dimensional isometric architectural render and realistic proportions.
+- Existing room-photo design, optional ceiling reference, prior app features and API configuration are retained.
+- Important: 3D Room Designer generates a rendered concept image, not an editable CAD/BIM/mesh model. AI image dimensions may not be construction-accurate.
+- APK build and physical-device testing have not been performed.

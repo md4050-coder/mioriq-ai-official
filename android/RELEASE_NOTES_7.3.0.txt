@@ -1,0 +1,9 @@
+MIORIQ AI 7.3.0 — Galaxy Premium
+
+- Improved Android microphone initialization for Live Voice.
+- Uses the standard device microphone input source for broader compatibility.
+- Reports microphone permission, initialization, start, and read errors to the app UI.
+- Shows “Listening” only after Android confirms that microphone recording has started.
+- Preserves existing app features and Galaxy Premium interface.
+
+Note: This is an updated source project, not a built APK. Live Voice still requires a valid Gemini API key and a model/API tier supported by that key. Device testing is required.

@@ -1,0 +1,13 @@
+MIORIQ AI 6.6.3 — Free on-device dubbing preview
+
+- Added timestamp-based translated speech preview using the device/browser Text-to-Speech engine.
+- Original video visuals remain unchanged; original audio is temporarily muted during dubbing preview and restored when preview stops or the video ends.
+- Playback follows subtitle segment timestamps and responds to pause, resume and seeking.
+- Retained translated subtitle preview and SRT/TXT/VTT downloads.
+- No paid dubbing provider is used for this preview.
+
+Limitations:
+- TTS voice, pronunciation and timing depend on installed device voices and may not match the original actor.
+- This is a playback preview only; it does not export a dubbed MP4, permanently replace audio, clone voices or lip-sync mouth movements.
+- Video understanding/translation still requires the configured Gemini service and is subject to free-tier quotas, server limits and the existing 12 MB upload limit.
+- APK build and physical-device testing have not been performed in this environment.

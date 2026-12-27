@@ -1,0 +1,7 @@
+MIORIQ AI 6.6.7 FREE — Dedicated Bottom Shortcuts
+
+- Added a dedicated bottom navigation button for Video Dubbing / Video Translator. It opens the existing video translation workspace directly.
+- Added a dedicated bottom navigation button for AI 3D Room Design. It opens the existing Room Designer directly, including room-photo editing and dimension-based design.
+- Kept the Chat, Learning, Tools and Settings navigation entries.
+- Adjusted bottom navigation spacing and icon sizing for six entries on mobile screens.
+- Video dubbing and image generation still depend on the configured AI/API services, supported models, device capabilities, network and quota. No APK build or physical-device test has been performed.

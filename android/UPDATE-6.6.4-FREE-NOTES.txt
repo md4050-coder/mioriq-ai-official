@@ -1,0 +1,5 @@
+MIORIQ AI 6.6.4 FREE
+
+Added: Export a WebM copy of the source video with translated subtitles burned into the picture. The original audio is retained when the Android WebView exposes captureStream audio tracks. Rendering runs in real time and takes roughly as long as the video.
+
+Important limitation: This is a translated-subtitle video export, NOT a fully dubbed video. The free built-in browser Text-to-Speech preview cannot be reliably captured as an audio track and muxed into the export. No voice cloning or lip-sync is included. Export compatibility depends on Android WebView MediaRecorder/captureStream support.

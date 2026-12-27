@@ -16,6 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract uploaded ZIP files
+        shell: bash
         run: |
           shopt -s nullglob
           files=( *.zip )
@@ -25,24 +26,30 @@ jobs:
             exit 1
           fi
 
+          mkdir -p extracted
+
           for file in "${files[@]}"; do
-            echo "Extracting $file"
+            echo "Extracting: $file"
             unzip -o "$file" -d extracted
           done
 
       - name: Organize extracted files
+        shell: bash
         run: |
-          if [ -d extracted ]; then
-            cp -a extracted/. .
-            rm -rf extracted
+          if [ -d extracted/.github/workflows ]; then
+            rm -rf extracted/.github/workflows
           fi
 
+          cp -a extracted/. .
+          rm -rf extracted
+
       - name: Commit and push changes
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -A
+          git add -A -- . ':(exclude).github/workflows/**'
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
@@ -50,4 +57,4 @@ jobs:
           fi
 
           git commit -m "Extract MIORIQ AI project files"
-          git push origin HEAD
+          git push origin HEAD:main

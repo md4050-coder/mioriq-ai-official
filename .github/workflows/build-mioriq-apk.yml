@@ -1,0 +1,48 @@
+
+name: Build MIORIQ AI APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'android/**'
+      - '.github/workflows/build-mioriq-apk.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get source code
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.4'
+
+      - name: Check project files
+        run: |
+          test -f android/app/build.gradle
+          test -f android/app/google-services.json
+
+      - name: Build APK
+        run: |
+          cd android
+          gradle assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MIORIQ-AI-7.4.4-APK
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

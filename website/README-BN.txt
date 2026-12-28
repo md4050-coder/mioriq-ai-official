@@ -1,16 +1,16 @@
-MIORIQ AI WEBSITE — FULL FEATURES 7.4.3
+MIORIQ AI Website 7.5.0
 
-এই ZIP-এ Android অ্যাপের মূল MIORIQ AI ইন্টারফেস ও ওয়েব-সমর্থিত ফিচারগুলো ওয়েবসাইটে আনার জন্য রাখা হয়েছে। আগের MIORIQ লোগো/আইকন রাখা হয়েছে।
+Cloudflare Pages Direct Upload:
+1. Extract this ZIP on a computer or upload using a platform that accepts ZIP deployment bundles.
+2. Upload the CONTENTS of this folder as the Pages assets directory.
+3. The entry page is index.html.
 
-আপলোড:
-১) ZIP Extract করুন।
-২) ভেতরের index.html, config.js, manifest.json এবং icons, assets, release, update ফোল্ডারগুলো একসাথে Cloudflare Pages-এর site root-এ দিন।
-৩) GitHub repository-তে ব্যবহার করলে repository-র website/ ফোল্ডারের পুরোনো ফাইলগুলোর জায়গায় এই ZIP-এর root-এর ফাইলগুলো website/ ফোল্ডারে দিন।
-৪) Deploy শেষে https://mioriq-ai.pages.dev খুলে পরীক্ষা করুন।
+Added: animated welcome dashboard, responsive sidebar, outside-tap menu closing, Escape/Back overlay handling, per-chat AI context, copy/share controls and browser text-to-speech for AI replies.
 
-গুরুত্বপূর্ণ:
-- config.js-এ Google API key খালি রাখা হয়েছে; কোনো ব্যক্তিগত API key ZIP-এ রাখা হয়নি।
-- AI proxy-র বর্তমান Worker route ও CORS সেটিংস ঠিক থাকতে হবে।
-- ব্রাউজারে voice recognition, camera, file access, image generation ইত্যাদি ডিভাইস/ব্রাউজার ও সার্ভার-সমর্থনের ওপর নির্ভর করবে।
-- Google/Firebase login, ফোনের alarm/notification, fingerprint এবং Android download/save bridge-এর মতো Native সুবিধা ওয়েব ব্রাউজারে পুরোপুরি একইভাবে চলবে না; প্রয়োজন হলে Android অ্যাপ ব্যবহার করতে হবে।
-- এই ZIP তৈরি করা হয়েছে; এখানে Cloudflare-এ নতুন করে deploy করা হয়নি এবং live end-to-end পরীক্ষা করা হয়নি।
+Notes: Image generation and Live Talk are not connected in this web build. PDF text extraction is not implemented. Browser speech features depend on device/browser support. Existing appToken remains client-visible in config.js; for production security, move authentication to a server-side Worker and rotate any exposed token.
+
+
+Version 7.5.1:
+- Live Talk uses browser SpeechRecognition + SpeechSynthesis. Requires supported browser and microphone permission. Android Chrome support varies by device.
+- PDF reading uses PDF.js from cdnjs and extracts selectable text from PDFs up to 8 MB and 40 pages. Scanned/image-only PDFs require OCR and are not supported.
+- Internet is required to load PDF.js.

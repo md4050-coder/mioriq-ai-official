@@ -1,0 +1,12 @@
+MIORIQ AI Website 7.4.4
+
+এই আপডেটে ওয়েব ব্রাউজারে সমর্থিত সুবিধা যোগ করা হয়েছে:
+- মাইক্রোফোন দিয়ে speech-to-text (ব্রাউজার সমর্থন ও অনুমতি সাপেক্ষে)
+- TXT, MD, CSV, JSON, LOG এবং কোড ফাইলের লেখা চ্যাটে যোগ (সর্বোচ্চ ১৫০ KB)
+- ক্যামেরা/গ্যালারি থেকে ছবি যুক্ত করে Gemini-তে পাঠানোর চেষ্টা (সর্বোচ্চ ৪ MB; Worker/API মডেল সমর্থন প্রয়োজন)
+- অনুবাদ ও ইংরেজি শেখার prompt shortcut
+- আগের লোগো, থিম ও চ্যাট ইতিহাস অক্ষত
+
+সীমাবদ্ধতা: PDF text extraction, image generation এবং real-time live voice এখনো এই ওয়েব প্যাকেজে বাস্তবায়িত নয়। Android-নির্ভর সুবিধা ওয়েবে একইভাবে পাওয়া যাবে না।
+
+আপলোড: ZIP extract করে website/ ফোল্ডারের ভেতরের সব ফাইল Cloudflare Pages-এর সঠিক output directory-তে দিন। আগে preview deployment-এ পরীক্ষা করুন।

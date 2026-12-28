@@ -1,8 +1,6 @@
-// MIORIQ AI website configuration. Worker token is public in the existing APK too.
-window.MIORIQ_CONFIG = {
-  apiBase: "https://calm-poetry-a212.mnyeasin2004.workers.dev",
-  appToken: "bb22c27684b870b52064e679",
-  model: "gemini-3.5-flash-lite",
-  appDownloadUrl: "",
-  appName: "MIORIQ AI"
-};
+// MIORIQ AI Website configuration
+// Keep the Google API key empty. AI requests use the configured Cloudflare Worker proxy.
+window.MIORIQ_KEY = "";
+window.MIORIQ_SHARE_URL = "https://mioriq-ai.pages.dev";
+window.MIORIQ_SHARE_TEXT = "MIORIQ AI: তোমার অল-ইন-ওয়ান AI সহকারী। ওয়েবসাইট দেখো:";
+window.MIORIQ_UPDATE_URL = "https://mioriq-ai.pages.dev/release/version.json";

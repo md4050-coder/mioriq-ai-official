@@ -1,8 +1,8 @@
 {
-  "versionCode": 742,
-  "versionName": "7.4.2",
+  "versionCode": 743,
+  "versionName": "7.4.3-web",
   "minimumVersionCode": 28,
-  "notes": "MIORIQ AI central update workspace release.",
-  "apkUrl": "",
+  "notes": "MIORIQ AI website feature update. Android app features adapted for browser; device-native functions may require the Android app.",
+  "apkUrl": "https://github.com/md4050-coder/mioriq-ai-official/releases/latest",
   "force": false
 }

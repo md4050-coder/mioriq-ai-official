@@ -4,37 +4,37 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'MIORIQ-AI-Android-7.4.3-Updated-Source.zip'
+      - 'android/**'
+      - '.github/workflows/build-apk-from-uploaded-zip.yml'
+
+permissions:
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Java
+      - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Extract source ZIP
-        run: |
-          unzip -o MIORIQ-AI-Android-7.4.3-Updated-Source.zip -d source
+      - name: Set up Gradle 8.4
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.4'
 
-      - name: Locate Android project
-        run: |
-          find source -name gradlew -type f
+      - name: Build Android debug APK
+        working-directory: android
+        run: gradle assembleDebug
 
-      - name: Build APK
-        run: |
-          cd "$(dirname "$(find "$GITHUB_WORKSPACE/source" -name gradlew -type f | head -1)")"
-          chmod +x gradlew
-          ./gradlew assembleDebug
-
-      - name: Upload APK
+      - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: MIORIQ-AI-APK
-          path: source/**/app/build/outputs/apk/debug/*.apk
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

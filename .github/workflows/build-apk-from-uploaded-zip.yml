@@ -1,0 +1,40 @@
+name: Build MIORIQ AI APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MIORIQ-AI-Android-7.4.3-Updated-Source.zip'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Extract source ZIP
+        run: |
+          unzip -o MIORIQ-AI-Android-7.4.3-Updated-Source.zip -d source
+
+      - name: Locate Android project
+        run: |
+          find source -name gradlew -type f
+
+      - name: Build APK
+        run: |
+          cd "$(dirname "$(find "$GITHUB_WORKSPACE/source" -name gradlew -type f | head -1)")"
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MIORIQ-AI-APK
+          path: source/**/app/build/outputs/apk/debug/*.apk
